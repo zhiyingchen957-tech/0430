@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>慢遊虎尾 - 虎尾特色美食導覽</title>
+    <!-- 引入 Google Fonts: Noto Serif TC (標題) 與 Noto Sans TC (內文) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&family=Noto+Serif+TC:wght@400;600;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 導覽列 -->
+    <nav class="navbar">
+        <div class="logo">慢遊虎尾</div>
+        <ul class="nav-links">
+            <li><a href="#hero">首頁</a></li>
+            <li><a href="#features">特色美食</a></li>
+            <li><a href="#menus">精選菜單</a></li>
+            <li><a href="#map-section">景點地圖</a></li>
+        </ul>
+    </nav>
+
+    <!-- 主視覺區塊 -->
+    <section id="hero" class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <h1 class="vertical-title">走進虎尾的<br>文化風景</h1>
+            <p class="hero-subtitle">每一段路，都值得慢慢品味</p>
+        </div>
+    </section>
+
+    <!-- 標題區塊 -->
+    <section class="section-title">
+        <div class="title-badge">必吃<br>美食</div>
+        <h2>特色店家介紹</h2>
+    </section>
+
+    <!-- 美食介紹區塊 -->
+    <section id="features" class="features">
+        
+        <!-- 虎尾米糕 -->
+        <div class="feature-item">
+            <div class="feature-image">
+                <img src="images/米糕照片.png" alt="虎尾米糕">
+                <div class="circle-decoration"></div>
+            </div>
+            <div class="feature-text">
+                <h3>虎尾米糕</h3>
+                <p class="description">
+                    虎尾人的在地早午餐！充滿古早味的米糕，糯米蒸得軟糯入味，淋上特製滷肉與甜辣醬，搭配香菜的提味，每一口都是懷舊的好滋味。
+                </p>
+                <a href="#menu-ricecake" class="btn-more">查看菜單 <span class="arrow">→</span></a>
+            </div>
+        </div>
+
+        <!-- 虎尾魷魚羹麵 -->
+        <div class="feature-item reverse">
+            <div class="feature-image">
+                <!-- 使用您提供的真實照片 -->
+                <img src="images/虎尾魷魚羹面照片.png" alt="虎尾魷魚羹麵">
+                <div class="circle-decoration color-blue"></div>
+            </div>
+            <div class="feature-text">
+                <h3>虎尾魷魚羹麵</h3>
+                <p class="description">
+                    濃郁鮮甜的琥珀色羹湯，包裹著爽脆的魷魚塊與滑順的黃麵。加上烏醋與特製辣椒，酸辣帶勁，是不可錯過的虎尾街頭美食。
+                </p>
+                <a href="#menu-squid" class="btn-more">查看菜單 <span class="arrow">→</span></a>
+            </div>
+        </div>
+
+        <!-- 虎珍堂 -->
+        <div class="feature-item">
+            <div class="feature-image">
+                <img src="images/虎珍堂照片.jpg" alt="虎珍堂 地瓜糕點">
+                <div class="circle-decoration color-yellow"></div>
+            </div>
+            <div class="feature-text">
+                <h3>虎珍堂</h3>
+                <p class="description">
+                    隱身在日式老屋中的甜點店，嚴選雲林在地優質地瓜，融合法式甜點工藝與台灣傳統糕餅，打造出精緻且充滿溫度的特色伴手禮。
+                </p>
+                <a href="#menu-dessert" class="btn-more">查看菜單 <span class="arrow">→</span></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 菜單區塊 -->
+    <section id="menus" class="menus">
+        <div class="section-title">
+            <div class="title-badge outline">精選<br>菜單</div>
+            <h2>店家菜單介紹</h2>
+        </div>
+
+        <div class="menu-grid">
+            <!-- 菜單 1 -->
+            <div class="menu-card" id="menu-ricecake">
+                <div class="menu-header">
+                    <h4>虎尾米糕</h4>
+                    <p>Huwei Rice Cake</p>
+                </div>
+                <ul class="menu-list">
+                    <li><span>招牌米糕 (小)</span><span>$30</span></li>
+                    <li><span>招牌米糕 (大)</span><span>$45</span></li>
+                    <li><span>排骨酥湯</span><span>$40</span></li>
+                    <li><span>綜合滷味拼盤</span><span>$50</span></li>
+                </ul>
+            </div>
+
+            <!-- 菜單 2 -->
+            <div class="menu-card" id="menu-squid">
+                <div class="menu-header">
+                    <h4>虎尾魷魚羹麵</h4>
+                    <p>Huwei Squid Noodles</p>
+                </div>
+                <ul class="menu-list">
+                    <li><span>魷魚羹麵/米粉</span><span>$60</span></li>
+                    <li><span>生炒花枝羹</span><span>$70</span></li>
+                    <li><span>乾麵 (特製肉燥)</span><span>$40</span></li>
+                    <li><span>燙青菜</span><span>$30</span></li>
+                </ul>
+            </div>
+
+            <!-- 菜單 3 -->
+            <div class="menu-card" id="menu-dessert">
+                <div class="menu-header">
+                    <h4>虎珍堂</h4>
+                    <p>Hu Zhen Tang Dessert</p>
+                </div>
+                <ul class="menu-list">
+                    <li><span>憨吉濃濃乳酪</span><span>$120</span></li>
+                    <li><span>紫薯流心餅 (盒)</span><span>$350</span></li>
+                    <li><span>虎月燒 (單個)</span><span>$50</span></li>
+                    <li><span>阿里山冷泡茶</span><span>$60</span></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- 地圖區塊 -->
+    <section id="map-section" class="map-section">
+        <div class="section-title">
+            <div class="title-badge">景點<br>地圖</div>
+            <h2>走讀虎尾街區</h2>
+        </div>
+        <div class="map-container">
+            <!-- 嵌入 Google Maps (虎尾鎮中心) -->
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14620.697419102436!2d120.432655!3d23.706173!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x346ebd37f1a3dcd7%3A0x6b29d91f173f4bb0!2sHuwei%20Township%2C%20Yunlin%20County%2C%20632!5e0!3m2!1sen!2stw!4v1700000000000!5m2!1sen!2stw" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </section>
+
+    <!-- 頁尾 -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="logo">慢遊虎尾</div>
+                <p>探索自然・歷史與文化</p>
+            </div>
+            <div class="footer-info">
+                <p><strong>地址：</strong>632 雲林縣虎尾鎮中正路 (此為示意範圍)</p>
+                <p><strong>聯絡信箱：</strong>info@huwei-travel.com.tw</p>
+                <p><strong>聯絡電話：</strong>(05) 632-0000</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>Copyright © 雲林虎尾文化觀光推廣 All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // 簡單的滑動效果與導覽列背景變更
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                nav.style.backgroundColor = 'rgba(255, 255, 255, 0.95)';
+                nav.style.boxShadow = '0 2px 10px rgba(0,0,0,0.1)';
+            } else {
+                nav.style.backgroundColor = 'transparent';
+                nav.style.boxShadow = 'none';
+            }
+        });
+    </script>
+</body>
+</html>
